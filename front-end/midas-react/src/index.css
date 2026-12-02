@@ -1,51 +1,44 @@
 
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+:root {
+  --background: 215 27% 12%;
+  --foreground: 210 40% 98%;
 
-@layer base {
-  :root {
-    --background: 215 27% 12%;
-    --foreground: 210 40% 98%;
+  --card: 217 33% 17%;
+  --card-foreground: 210 40% 98%;
 
-    --card: 217 33% 17%;
-    --card-foreground: 210 40% 98%;
+  --popover: 217 33% 17%;
+  --popover-foreground: 210 40% 98%;
 
-    --popover: 217 33% 17%;
-    --popover-foreground: 210 40% 98%;
+  --primary: 203 80% 57%;
+  --primary-foreground: 210 40% 98%;
 
-    --primary: 203 80% 57%;
-    --primary-foreground: 210 40% 98%;
+  --secondary: 143 48% 40%;
+  --secondary-foreground: 210 40% 98%;
 
-    --secondary: 143 48% 40%;
-    --secondary-foreground: 210 40% 98%;
+  --muted: 217 33% 17%;
+  --muted-foreground: 215 20.2% 65.1%;
 
-    --muted: 217 33% 17%;
-    --muted-foreground: 215 20.2% 65.1%;
+  --accent: 219 70% 30%;
+  --accent-foreground: 210 40% 98%;
 
-    --accent: 219 70% 30%;
-    --accent-foreground: 210 40% 98%;
+  --destructive: 0 100% 50%;
+  --destructive-foreground: 210 40% 98%;
 
-    --destructive: 0 100% 50%;
-    --destructive-foreground: 210 40% 98%;
+  --border: 214 32% 28%;
+  --input: 214 32% 28%;
+  --ring: 203 80% 57%;
 
-    --border: 214 32% 28%;
-    --input: 214 32% 28%;
-    --ring: 203 80% 57%;
-
-    --radius: 0.5rem;
-  }
+  --radius: 0.5rem;
 }
 
-@layer base {
-  * {
-    @apply border-border;
-  }
+* {
+  border-color: hsl(var(--border));
+}
 
-  body {
-    @apply bg-background text-foreground;
-    font-feature-settings: "rlig" 1, "calt" 1;
-  }
+body {
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-feature-settings: "rlig" 1, "calt" 1;
 }
 
 .leaflet-container {

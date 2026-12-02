@@ -25,6 +25,17 @@ public class User {
     @Email(message = "Email should be valid")
     private String email;
 
+    @Column(name = "role")
+    private String role;
+
+    public String getRole() {
+        return role;
+    }
+
+    public void setRole(String role) {
+        this.role = role;
+    }
+
     public String getUsername() {
         return username;
     }

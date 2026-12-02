@@ -72,7 +72,6 @@ function RealTimeClockWithDate() {
     return (
       <div style={{ 
         fontFamily: "'Courier New', Courier, monospace", 
-        fontSize: '2rem', 
         color: 'white', 
             textAlign: 'center',
             display: "flex",

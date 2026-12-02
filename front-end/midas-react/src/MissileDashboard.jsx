@@ -58,12 +58,11 @@ function MissileDashboard() {
   useEffect(() => {
     const fetchMissilePosition = async () => {
       try {
-        const response = await axios.get('http://127.0.0.1:8080/api/missile-data', {
-          auth: { username: 'admin', password: 'aa' },
-        });
+        const response = await axios.get('http://127.0.0.1:8080/api/missile-data');
 
-        const { lat, lng } = response.data;
-        setPosition([lat, lng]);
+        if (response.data && typeof response.data.latitude === 'number' && typeof response.data.longitude === 'number') {
+          setPosition([response.data.latitude, response.data.longitude]);
+        }
       } catch (error) {
         console.error('Error fetching missile position:', error);
       }

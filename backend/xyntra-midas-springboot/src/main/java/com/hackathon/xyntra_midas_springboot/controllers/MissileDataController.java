@@ -22,6 +22,12 @@ public class MissileDataController {
     @GetMapping
     public Position sendMissileData() {
         System.out.println("Send");
+        if (latestMissile == null) {
+            Position defaultPos = new Position();
+            defaultPos.latitude = 22.5937;
+            defaultPos.longitude = 78.9629;
+            return defaultPos;
+        }
         return latestMissile.currentPosition;   // Send the latest missile data to frontend
     }
 }
